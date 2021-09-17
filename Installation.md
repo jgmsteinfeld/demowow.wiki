@@ -5,7 +5,7 @@
 
 2. Send a message to the [demowow Teams Installation Channel](https://teams.microsoft.com/l/channel/19%3aad7c710751664d458c984c6a29a74690%40thread.tacv2/Installation?groupId=c62f9bea-b605-44c2-96df-796502affdaf&tenantId=8bcff170-9979-491e-8683-d8ced0850bad)
 
-     _**NOTE: Lastest AMI is demowow_v1.6**_
+     > _**NOTE: Lastest AMI is demowow_v1.6**_
 
 ## Launch a new instance based on this AMI
 
@@ -17,9 +17,22 @@
 
 1. Select the shared AMI and click the **Launch** button at the top and enter the following information
    * **Step 2: Instance Type = t2.2xlarge** – 8vCPUs, 32 GB RAM – We are working to slim down the requirements, but this is what we recommend for the current version.
-   * **Step 3: Configure Instance Details = \<Click Next\>** 
-   * **Step 4: Add Storage = \<Click Next\>**
-   * **Step 5: Add Tags = \<Add Appropriate Tags like "Owner = \<Your Name\>, Purpose = DemoWow Demos"**
+   * **Step 3: Configure Instance Details** = \<Click Next\>
+   * **Step 4: Add Storage** = \<Click Next\>
+   * **Step 5: Add Tags** = \<Add Appropriate Tags like "Owner = \<Your Name\>, Purpose = DemoWow Demos"
+   * **Step 6: Configure Security Group** - You need to add zScalar and your true Public IP address entries
+     * Goto: https://ip.zscaler.com/
+     * Click on "Connection Quality" at the top of the screen
+       <Picture>
+     * External IP has your original provider IP Address
+       <Picture>
+     * Your entries should look similar to the following:
+       <Picture>
+
+       > _NOTE: Do not forget to delete the existing open IP as this will make this instance vulnerable to hackers_
+
+
+
 
 
 
