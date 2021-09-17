@@ -15,6 +15,12 @@
 
    ![Private Image](https://user-images.githubusercontent.com/28930867/133858706-93b51fc9-cc24-4b30-bcab-16ba9616b91e.png)
 
-1. Select the shared AMI and select **Launch**
+1. Select the shared AMI and click the **Launch** button at the top and enter the following information
+   * **Step 2: Instance Type = t2.2xlarge** – 8vCPUs, 32 GB RAM – We are working to slim down the requirements, but this is what we recommend for the current version.
+   * **Step 3: Configure Instance Details = \<Click Next\>** 
+   * **Step 4: Add Storage = \<Click Next\>**
+   * **Step 5: Add Tags = \<Add Appropriate Tags like "Owner = \<Your Name\>, Purpose = DemoWow Demos"**
+
+
 
 
