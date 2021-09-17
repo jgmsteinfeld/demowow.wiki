@@ -5,3 +5,9 @@
 
 2. Send a message to the [demowow Teams Installation Channel](https://teams.microsoft.com/l/channel/19%3aad7c710751664d458c984c6a29a74690%40thread.tacv2/Installation?groupId=c62f9bea-b605-44c2-96df-796502affdaf&tenantId=8bcff170-9979-491e-8683-d8ced0850bad)
 
+     _**NOTE: Lastest AMI is demowow_v1.6**_
+
+## Launch a new instance based on this AMI
+
+1. Login to your AWS Console
+
