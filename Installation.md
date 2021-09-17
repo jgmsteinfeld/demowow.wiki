@@ -13,4 +13,8 @@
 1. Switch to Region:  N. Virginia (US-East-1)
 1. Goto AMI’s select Private images
 
+   ![Private Image](https://user-images.githubusercontent.com/28930867/133858706-93b51fc9-cc24-4b30-bcab-16ba9616b91e.png)
+
+1. Select the shared AMI and select **Launch**
+
 
