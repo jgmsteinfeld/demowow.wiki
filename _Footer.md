@@ -1,1 +1,1 @@
-![ServiceNow Logo](https://user-images.githubusercontent.com/28930867/133863054-50615e07-2535-4b25-aa73-b6f969e00636.png)
+![ServiceNow Logo](https://user-images.githubusercontent.com/28930867/133863143-f81423b1-d3a7-49c2-a7e0-122c5d7b4ce3.png)
