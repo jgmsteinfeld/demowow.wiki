@@ -38,6 +38,34 @@
 
      * Click **"Review and Launch"** 
 
+## Launch Kubernetes Cluster & Application Environment
+
+1. ssh to your AWS instance as ec2-user _(with your SSH Key)_
+   
+   `$ ssh ec2-user@<your VM public IP> -i <your privatekey.pem>`
+
+2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
+
+   `ls -la`
+
+   > NOTE: You should see the following file in the /home/ec2-user directory:  _install_microservices_demo.sh_
+
+3. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
+   
+   `$ ./install_micorservices_demo.sh”` 
+   
+   and selecting “1” to deploy the Boutique application.
+
+   ![Install_microservices_demo.sh](https://user-images.githubusercontent.com/28930867/133861162-b7a164f2-1967-4bfd-96f6-bc22ebda0f00.png)
+
+   > _**NOTE: This script will take about ~5 min to run and it installs the following:**_
+   > * Stands up the Kubernetes cluster using Minikube
+   > * Deploys “istio” Service Mesh into the cluster – This is used to visualize the application and can do more things like traffic shaping, induce errors and delays
+   > * Deploys “node-exporter” into the cluser – Allows us to get node level metrics
+   > * Deploys “Prometheus” monitoring into the cluster – We utilize Prometheus to get metric and event data about the cluster and the Boutique app via ACC-M
+   > * Deploys “Grafana” dashboard into the cluster – This is the interface to pull Service Map, Alert, metricbase data into this dashboard to show how “open” our Observability platform is.
+   > * Deploys “Boutique” microservices based app into the cluster – This is the main app we use for the environment
+   > * Deploys “Chaos-Mesh” into the cluster – We can utilize this for induce issues (Ex. DNS issues, Pod failures, Network Delays, etc..) into the environment.
 
 
 
