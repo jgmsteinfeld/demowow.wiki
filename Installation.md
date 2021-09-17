@@ -10,4 +10,7 @@
 ## Launch a new instance based on this AMI
 
 1. Login to your AWS Console
+1. Switch to Region:  N. Virginia (US-East-1)
+1. Goto AMI’s select Private images
+
 
