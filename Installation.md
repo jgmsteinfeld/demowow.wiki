@@ -34,7 +34,9 @@
 
        > _NOTE: Do not forget to delete the existing open IP as this will make this instance vulnerable to hackers_
 
-     * Click "Review and Launch" 
+       ![Delete Open SSH Entry](https://user-images.githubusercontent.com/28930867/133860634-71b3a9ea-bef8-4df4-bdce-61889c7cfac2.png)
+
+     * Click **"Review and Launch"** 
 
 
 
