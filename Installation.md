@@ -31,6 +31,8 @@
 
        > _NOTE: Do not forget to delete the existing open IP as this will make this instance vulnerable to hackers_
 
+     * Click "Review and Launch" 
+
 
 
 
