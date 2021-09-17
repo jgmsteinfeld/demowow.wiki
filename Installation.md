@@ -23,11 +23,14 @@
    * **Step 6: Configure Security Group** - You need to add zScalar and your true Public IP address entries
      * Goto: https://ip.zscaler.com/
      * Click on "Connection Quality" at the top of the screen
-       <Picture>
+
+       ![zScalar.com](https://user-images.githubusercontent.com/28930867/133860311-026016e0-29ea-45df-ba31-bdec6b56f381.png)
      * External IP has your original provider IP Address
-       <Picture>
+
+       ![External IP](https://user-images.githubusercontent.com/28930867/133860415-c5c7e395-5714-4deb-9442-b8a36a45532b.png)
      * Your entries should look similar to the following:
-       <Picture>
+       
+       ![Security Group Setup](https://user-images.githubusercontent.com/28930867/133860540-6d09705c-0efc-4737-bd13-6793e07732f8.png)
 
        > _NOTE: Do not forget to delete the existing open IP as this will make this instance vulnerable to hackers_
 
