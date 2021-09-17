@@ -67,6 +67,16 @@
    > * Deploys “Boutique” microservices based app into the cluster – This is the main app we use for the environment
    > * Deploys “Chaos-Mesh” into the cluster – We can utilize this for induce issues (Ex. DNS issues, Pod failures, Network Delays, etc..) into the environment.
 
+   
+   > _**NOTE: disregard “unable to recognize” and other warning messages. These are expected and are not required for a running environment.**_
+
+4. Details for accessing the environment are in a file called “microservicesaccess”, in your home directory (“/home/ec2-user”). Display the contents of this file by catting it out: 
+   
+   `$ cat microservicesaccess`
+
+   The output should look similar to the following:
+   
+   ![microservicesaccess file](https://user-images.githubusercontent.com/28930867/133861953-841e8746-2fda-4011-8733-55addaf0e91d.png)
 
 
 
