@@ -78,6 +78,26 @@
    
    ![microservicesaccess file](https://user-images.githubusercontent.com/28930867/133861953-841e8746-2fda-4011-8733-55addaf0e91d.png)
 
+5. Now click (or copy paste) the links in your “microservicesaccess” to validate the different components are running in your cluster:
+
+   * **Boutique PublicIP Access:** This is the Boutique web application
+   * **Boutique Public IstioGateway URL:** This is the IP for the Istio Ingress Gateway which intercepts traffic for Service-Mesh visibility, but will bring you to same Boutique app page
+
+     ![Boutique Home Page](https://user-images.githubusercontent.com/28930867/133867731-dec88adf-ab1d-4420-b042-b2f728cbeee4.png)
+
+   * **Public Kiali Access:** This will bring up the Kiali dashboard that provides a graphical way to view the Istio Service-Mesh information
+   * **Public Prometheus URL:**  Prometheus URL – ACC-M will capture metrics/events for K8s and Application
+   * **Public Grafana URL:** Grafana Dashboard Interface
+   * **Kubernetes Dashboard URL:**  K8s dashboard for visualizing health of K8s environment
+     > NOTE: When going to this dashboard you will a page saying "Your Connection is not private". You just need to type the following while on that screen
+
+       `thisisunsafe`
+
+       ![K8 Dashboard Warning Page](https://user-images.githubusercontent.com/28930867/133867835-d7c30baa-bc1d-4e68-987e-0f9f7e234caf.png)
+      
+   * **Chaos-Mesh Dashboard URL:** Chaos-mesh allows us to introduce random failures into the environment.  No current tests but will be added shortly. In the meantime, please feel free to play and add your own tests (https://chaos-mesh.org/)
+
+
 
 
 
