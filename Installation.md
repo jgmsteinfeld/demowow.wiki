@@ -1,21 +1,8 @@
-## Getting the Latest AMI
+## Launch a new Amazon Linux 2 instance
 
-1. Login to your AWS account and note the account number.  This is necessary so AMI can be shared with your account.
-![AWS Account Number](https://user-images.githubusercontent.com/28930867/133857466-eea67729-2018-4717-b6e6-5dc4df03bf10.png)
-
-2. Send a message to the [demowow Teams Installation Channel](https://teams.microsoft.com/l/channel/19%3aad7c710751664d458c984c6a29a74690%40thread.tacv2/Installation?groupId=c62f9bea-b605-44c2-96df-796502affdaf&tenantId=8bcff170-9979-491e-8683-d8ced0850bad)
-
-     > _**NOTE: Lastest AMI is demowow_v1.6**_
-
-## Launch a new instance based on this AMI
-
-1. Login to your AWS Console
-1. Switch to Region:  N. Virginia (US-East-1)
-1. Goto AMI’s select Private images
-
-   ![Private Image](https://user-images.githubusercontent.com/28930867/133858706-93b51fc9-cc24-4b30-bcab-16ba9616b91e.png)
-
-1. Select the shared AMI and click the **Launch** button at the top and enter the following information
+1. Login to your AWS Console and goto EC2 and click on **Launch Instances** button and enter the following information
+   * **Step 1: Choose an Amazon Machine Image (AMI)** = Make sure to select "Amazon Linux 2 AMI (HVM), SSD Volume Type" AMI
+   ![Amazon Linux 2 Instance Type](https://user-images.githubusercontent.com/28930867/134737923-3b7906a6-4962-494a-bb78-5c936879cd7f.png)
    * **Step 2: Instance Type = t2.2xlarge** – 8vCPUs, 32 GB RAM – We are working to slim down the requirements, but this is what we recommend for the current version.
    * **Step 3: Configure Instance Details** = \<Click Next\>
    * **Step 4: Add Storage** = \<Click Next\>
