@@ -43,7 +43,7 @@
 
 3. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
    
-   `$ ./install_micorservices_demo.sh` 
+   `$ ./install_microservices_demo.sh` 
    
    and selecting “1” to deploy the Boutique application.
 
