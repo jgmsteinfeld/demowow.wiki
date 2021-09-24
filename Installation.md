@@ -31,6 +31,10 @@
    
    `$ ssh ec2-user@<your VM public IP> -i <your privatekey.pem>`
 
+2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory).
+
+   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.1/install_demowow.sh | bash`
+
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
 
    `ls -la`
