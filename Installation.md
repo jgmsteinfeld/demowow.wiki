@@ -1,3 +1,24 @@
+## ServiceNow Pre-Requisites
+
+Validate the following Plugins are turned on:
+
+Base Plugins
+* MetricBase (plugin id: com.snc.clotho)
+
+Store Application Plugins
+* CMDB CI Class Models (sn_cmdb_ci_class) - Version 1.21.0 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/ae99d84b2320330006c0110d96bf65b3/1.28.0)
+* Discovery and Service Mapping Patterns (sn_itom_patterns) - Version 1.0.72 or higher
+* Agent Client Collector Framework version (sn_agent) - Version 2.5.0
+* Event Management Core (sn_em_ai) - Version 19.2.8 or higher
+* Metric Intelligence (  ) - Version 1.1.3 or higher
+* Agent Client Collector for Monitoring (. ) - Version 2.5.1
+* (Optional) Health Log Analytics ( ) - Version 19.1.5 or higher
+
+
+
+
+
+
 ## Launch a new Amazon Linux 2 instance
 
 1. Login to your AWS Console and goto EC2 and click on **Launch Instances** button and enter the following information
