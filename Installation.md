@@ -169,6 +169,23 @@ Validate the following Plugins are turned on:
    * Navigate to **“Kubernetes > services”** and click on **“frontend-external”** and then click on **“Kubernetes Connectivity”** button and validate screen shows all the correct relationships discovered from Istio Service-Mesh. CNO can also get connectivity via the included tcpdump utility, so ServiceMesh is not required (See Below).
      <img width="1200" alt="2021-10-02_17-49-45" src="https://user-images.githubusercontent.com/28930867/135732665-2de4b591-9a4a-4661-8843-8b6c53a4bf20.png">
 
+     This should almost mirror the view you have in the Kiali dashboard. Since they are both reading Service-Mesh connections (Kiali dashboard link is found on the EC2 instance by running: 
+      
+         `$cat /home/ec2-user/microservicesaccess`
+       
+      And click on copy into your browser the URL for **“Public Kiali Access”**
+
+      <img width="1200" alt="2021-10-02_17-49-45" src=https://user-images.githubusercontent.com/28930867/135732785-414051d3-c5f9-458f-b6d1-24b24614ced3.png>
+
+9. Create an application service from K8’s Istio Service-Mesh Discovery
+   * Goto **“Cloud Native Admin > Service Map Candidates”** and click on **“Frontend-external”** candidate.  This is the main entry point for the Boutique application itself and thus the candidate we want to create a service map for.  
+   * Click on the **“Create Application Service”** button as seen below which will create an application service from the discovered Istio Service-Mesh relationships in our cluster.
+
+     <img width="1000" alt="2021-10-02_18-07-33" src="https://user-images.githubusercontent.com/28930867/135732954-51bfcae7-df8d-40c6-9f17-c1e2c212c7a8.png">
+
+
+
+
 
 
    
