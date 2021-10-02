@@ -157,11 +157,22 @@ Validate the following Plugins are turned on:
 6. To validate the install do the following
    * Goto “Cloud Native > K8s Mid Servers” and validate the MID installed and validated.
    * After midserver is up goto “Cloud Native > K8s Agents” and validate you have 2 Agents (See Below)
-
+     <img width="1503" alt="2021-10-02_17-27-18" src="https://user-images.githubusercontent.com/28930867/135732423-8e6434e4-9e0e-4a0b-936f-0779e5c515f9.png">
 
    * Next goto “Discovery > Status” and after a few minutes you should see a “Kubernetes discover from MID in cluster” schedule discovery. 
 
 7. Goto your “Kubernetes Dashboard” and you can watch progress of what is being discovered. When it is complete your dashboard counts for this one cluster should look similar to the screenshot below.
+
+   <img width="1000" alt="2021-10-02_17-41-53" src="https://user-images.githubusercontent.com/28930867/135732515-08ecff1d-f287-4903-a074-7e3b0cd41aea.png">
+
+8. To validate discovery worked properly check the following:
+   * Navigate to **“Kubernetes > services”** and click on **“frontend-external”** and then click on **“Kubernetes Connectivity”** button and validate screen shows all the correct relationships discovered from Istio Service-Mesh. CNO can also get connectivity via the included tcpdump utility, so ServiceMesh is not required (See Below).
+     <img width="1200" alt="2021-10-02_17-49-45" src="https://user-images.githubusercontent.com/28930867/135732665-2de4b591-9a4a-4661-8843-8b6c53a4bf20.png">
+
+
+
+   
+
 
 
 
