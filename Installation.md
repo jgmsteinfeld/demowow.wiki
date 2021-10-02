@@ -138,14 +138,18 @@ Validate the following Plugins are turned on:
       `$ kubectl get namespace`
 
       Output should look like the following:
+
+      ![kubectl CNO Ooutput](https://user-images.githubusercontent.com/28930867/135731340-9e51db56-08f4-4af7-b134-bd5ab02d68da.png)
  
       This will automatically do the following:
       * Deploy Containerized MID & ACC-M into the Cluster
       * Discover your Cluster & Resources
-      * via Kubernetes discovery (automatic)
-      * via reading service relationships if Istio Service-Mesh is deployed
+         * via Kubernetes discovery (automatic)
+         * via reading service relationships via Istio Service-Mesh or tcpdump (via eBPF connections)
       * Deploy ACC-M checks for health of the cluster & resources
 
         > **NOTE: It could take a few 10-15 minutes for Cluster to be discovered and checks to be deployed.  Below is a diagram showing the process of what is happening when installing CNO in a cluster.**
+          
+        <img src="https://user-images.githubusercontent.com/28930867/135731558-af87481a-a18e-46dc-b39b-57eafce36920.png" width="800" height="600" />
 
 
