@@ -131,7 +131,21 @@ Validate the following Plugins are turned on:
 4. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
 ![Deploy CNO to K8s Cluster](https://user-images.githubusercontent.com/28930867/135731135-4c25a34a-f148-4e8a-9e72-c03ed5b5e290.png)
 
+    > **NOTE: Make sure to use the user you just defined in the previous step when asked**
 
+     After you copy and paste the Deploy MID and agents command into your DemoWow check that the “servicenow” namespace exists in the cluster by running:
+     
+      `$ kubectl get namespace`
 
+      Output should look like the following:
+ 
+      This will automatically do the following:
+      * Deploy Containerized MID & ACC-M into the Cluster
+      * Discover your Cluster & Resources
+      * via Kubernetes discovery (automatic)
+      * via reading service relationships if Istio Service-Mesh is deployed
+      * Deploy ACC-M checks for health of the cluster & resources
+
+        > **NOTE: It could take a few 10-15 minutes for Cluster to be discovered and checks to be deployed.  Below is a diagram showing the process of what is happening when installing CNO in a cluster.**
 
 
