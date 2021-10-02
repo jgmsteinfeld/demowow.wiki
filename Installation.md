@@ -183,6 +183,16 @@ Validate the following Plugins are turned on:
 
      <img width="1000" alt="2021-10-02_18-07-33" src="https://user-images.githubusercontent.com/28930867/135732954-51bfcae7-df8d-40c6-9f17-c1e2c212c7a8.png">
 
+   * Your map should look like the following:
+
+     <img width="1200" alt="2021-10-02_18-11-09" src="https://user-images.githubusercontent.com/28930867/135733028-fc7fb082-6fc3-477b-b7a8-6b8232c905d8.png">
+
+   * If you want to change the name of the Application Service now is the time to do so as we need the application service name set prior to configuring HLA to parse the logs.
+
+## Install demoWow update sets
+
+
+
 
 
 
