@@ -113,7 +113,9 @@ Validate the following Plugins are turned on:
 
 ## Deploy “Cloud Native Operations” Store Application (Version 2.1.7 on Quebec & 2.2.1 on Rome)
 
+1. Follow Instructions for Cloud Native Operations for Version your on ([2.1.7 for Quebec](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.1.7) & [2.2.1 for Rome](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.2.1))
 
+2. Test
 
 
 
