@@ -129,7 +129,7 @@ Validate the following Plugins are turned on:
    * evt_mgmt_admin (only if Health Log Analytics is installed on the instance)
 
 4. In our instance go to **Cloud Native Operations > Deploy to K8s Cluster** and click on **Copy to clipboard** under the deploy section
-   <img width="1791" alt="2021-10-02_17-19-52" src="https://user-images.githubusercontent.com/28930867/135732062-30697232-db5d-44c0-826c-22b0b6f93fca.png">
+   <img width="1791" alt="Deploy CNO to K8s Cluster" src="https://user-images.githubusercontent.com/28930867/135732062-30697232-db5d-44c0-826c-22b0b6f93fca.png">
 
 5. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
 
@@ -153,5 +153,15 @@ Validate the following Plugins are turned on:
         > **NOTE: It could take a few 10-15 minutes for Cluster to be discovered and checks to be deployed.  Below is a diagram showing the process of what is happening when installing CNO in a cluster.**
           
         <img src="https://user-images.githubusercontent.com/28930867/135731558-af87481a-a18e-46dc-b39b-57eafce36920.png" width="800" height="600" />
+
+6. To validate the install do the following
+   * Goto “Cloud Native > K8s Mid Servers” and validate the MID installed and validated.
+   * After midserver is up goto “Cloud Native > K8s Agents” and validate you have 2 Agents (See Below)
+
+
+   * Next goto “Discovery > Status” and after a few minutes you should see a “Kubernetes discover from MID in cluster” schedule discovery. 
+
+7. Goto your “Kubernetes Dashboard” and you can watch progress of what is being discovered. When it is complete your dashboard counts for this one cluster should look similar to the screenshot below.
+
 
 
