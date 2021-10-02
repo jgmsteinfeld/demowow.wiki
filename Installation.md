@@ -129,6 +129,7 @@ Validate the following Plugins are turned on:
    * evt_mgmt_admin (only if Health Log Analytics is installed on the instance)
 
 4. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
+![Deploy CNO to K8s Cluster](https://user-images.githubusercontent.com/28930867/135731135-4c25a34a-f148-4e8a-9e72-c03ed5b5e290.png)
 
 
 
