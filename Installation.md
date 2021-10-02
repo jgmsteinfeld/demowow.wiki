@@ -111,7 +111,9 @@ Validate the following Plugins are turned on:
       
    * **Chaos-Mesh Dashboard URL:** Chaos-mesh allows us to introduce random failures into the environment.  No current tests but will be added shortly. In the meantime, please feel free to play and add your own tests (https://chaos-mesh.org/)
 
-## Deploy “Cloud Native Operations” Store Application (Version 2.1.7)
+## Deploy “Cloud Native Operations” Store Application (Version 2.1.7 on Quebec & 2.2.1 on Rome)
+
+
 
 
 
