@@ -122,6 +122,13 @@ Validate the following Plugins are turned on:
 
     > **NOTE:  If you don’t have HLA on your instance, don’t load the HLA Update Set.**
 
+3. After CNO install, create a ServiceNow User the MID will connect to the instance as. This user needs to have the following role permissions:
+   * mid_server
+   * discovery_admin
+   * app_service_admin
+   * evt_mgmt_admin (only if Health Log Analytics is installed on the instance)
+
+4. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
 
 
 
