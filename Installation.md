@@ -107,7 +107,7 @@ Validate the following Plugins are turned on:
 
        `thisisunsafe`
 
-       ![K8 Dashboard Warning Page](https://user-images.githubusercontent.com/28930867/133867835-d7c30baa-bc1d-4e68-987e-0f9f7e234caf.png)
+       <img src="https://user-images.githubusercontent.com/28930867/133867835-d7c30baa-bc1d-4e68-987e-0f9f7e234caf.png" width="600" height="350" />
       
    * **Chaos-Mesh Dashboard URL:** Chaos-mesh allows us to introduce random failures into the environment.  No current tests but will be added shortly. In the meantime, please feel free to play and add your own tests (https://chaos-mesh.org/)
 
@@ -128,8 +128,10 @@ Validate the following Plugins are turned on:
    * app_service_admin
    * evt_mgmt_admin (only if Health Log Analytics is installed on the instance)
 
-4. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
-![Deploy CNO to K8s Cluster](https://user-images.githubusercontent.com/28930867/135731135-4c25a34a-f148-4e8a-9e72-c03ed5b5e290.png)
+4. In our instance go to **Cloud Native Operations > Deploy to K8s Cluster** and click on **Copy to clipboard** under the deploy section
+   <img width="1791" alt="2021-10-02_17-19-52" src="https://user-images.githubusercontent.com/28930867/135732062-30697232-db5d-44c0-826c-22b0b6f93fca.png">
+
+5. Go back to your Demowow EC2 instance terminal window and as ec2-user install the Cloud Native components into your cluster by following instructions in Cloud Native Install guide “Deploy ServiceNow Elements into the Kubernetes Cluster”
 
     > **NOTE: Make sure to use the user you just defined in the previous step when asked**
 
