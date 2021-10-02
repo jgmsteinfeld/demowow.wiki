@@ -115,7 +115,12 @@ Validate the following Plugins are turned on:
 
 1. Follow Instructions for Cloud Native Operations for Version your on ([2.1.7 for Quebec](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.1.7) & [2.2.1 for Rome](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.2.1))
 
-2. Test
+    > **NOTE: CNO Install Guide and update sets are found in the "Supporting Links and Docs" section in the lower right**
+      ![CNO Supporting Links and Docs](https://user-images.githubusercontent.com/28930867/135730632-05506737-2666-430b-8438-ac64b01d8f53.png)
+
+2. **IMPORTANT:  Install the update sets referenced above before installing the CNO Application**
+
+    > **NOTE:  If you don’t have HLA on your instance, don’t load the HLA Update Set.**
 
 
 
