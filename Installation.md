@@ -191,6 +191,23 @@ Validate the following Plugins are turned on:
 
 ## Install demoWow update sets
 
+1. Download DemoWow Update sets from the following location:
+   * DemoWow Update Sets
+
+2. Install the update sets in the following order:
+   * DW_01_SN_Slack_Integration_v1.0.0.xml
+   * DW_02_Event_Generator_v2.5.xml
+   * DW_03_DemoWow_01.xml
+   * DW_03_DemoWow_02.xml
+•	5_DemoWowv2_1.xml
+•	6_DemoWow_2_2.xml
+•	7_DemoWowv2_3.xml
+•	8_DemoWow2_4.xml
+•	9_System Status v2 1.0.1.xml
+•	10_System Status v2_1.xml
+•	11_System Status v2 - Global Update.xml
+•	12_K8s_istio_service_metrics.xml
+•	13_DemoWow_KB_EvtGen.xml
 
 
 
