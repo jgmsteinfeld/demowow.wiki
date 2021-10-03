@@ -6,6 +6,7 @@ Validate the following Plugins are turned on:
 * MetricBase (com.snc.clotho)
 * ServiceNow IntegrationHub Enterprise Pack Installer (com.glide.hub.integrations.enterprise) 
     > (Note: You will need to login to your instance as Maint)
+* I18N: Knowledge Management Internationalization Plugin v2 (com.glideapp.knowledge.i18n2)
 * Knowledge Management Advanced (snc.knowledge_advanced)
 
 **Store Application Plugins**
