@@ -6,6 +6,7 @@ Validate the following Plugins are turned on:
 * MetricBase (com.snc.clotho)
 * ServiceNow IntegrationHub Enterprise Pack Installer (com.glide.hub.integrations.enterprise) 
     > (Note: You will need to login to your instance as Maint)
+* Knowledge Management Advanced (snc.knowledge_advanced)
 
 **Store Application Plugins**
 * CMDB CI Class Models (sn_cmdb_ci_class) - Version 1.21.0 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/ae99d84b2320330006c0110d96bf65b3/1.28.0)
