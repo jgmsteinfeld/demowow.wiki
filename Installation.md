@@ -208,7 +208,9 @@ Validate the following Plugins are turned on:
    * DW_07_System Status v2 - Global Update.xml
    * DW_08_DemoWow_KB_EvtGen.xml
 
+## Update URL field for the Application Service
 
+   We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a vew “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
 
 
 
