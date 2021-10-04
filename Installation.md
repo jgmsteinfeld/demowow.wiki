@@ -195,7 +195,7 @@ Validate the following Plugins are turned on:
 ## Install demoWow update sets
 
 1. Download DemoWow Update sets from the following location:
-   * DemoWow Update Sets
+   * [DemoWow Update Sets](https://servicenow.sharepoint.com/sites/itxamssc/Shared%20Documents/Forms/AllItems.aspx?originalPath=aHR0cHM6Ly9zZXJ2aWNlbm93LnNoYXJlcG9pbnQuY29tLzpmOi9zL2l0eGFtc3NjL0VoVlc5TEI4akxkSW5WRHJvTkxoV1E0QjZsOUpWZ3JrMk9tZ1dMa05yalpxTmc%5FcnRpbWU9RGc3XzBOVVoyRWc&sortField=LinkFilename&isAscending=true&viewid=49082c6f%2D8a44%2D489b%2Da23b%2D62197cf2da59&id=%2Fsites%2Fitxamssc%2FShared%20Documents%2FProject%20ITx%2F%23demoWow%2FDemoWow%20Install)
 
 2. Install the update sets in the following order:
    * DW_01_SN_Slack_Integration_v1.0.0.xml
