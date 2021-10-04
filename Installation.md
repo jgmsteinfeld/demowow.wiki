@@ -212,7 +212,21 @@ Validate the following Plugins are turned on:
 
    We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a vew “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
 
+1. Go back to “Boutique” application service you created from the service mapping candidates and click on gear to get to get back to the “Additional Info” page.
 
+   ![image](https://user-images.githubusercontent.com/28930867/135786507-851d30f1-95b2-484c-8f75-136c02b5899f.png)
+
+2. Click on the **“URL”** lock icon and put in the Boutique application URL which is “Public IstioGateway URL” from your EC2 instance (See Below).
+   ![image](https://user-images.githubusercontent.com/28930867/135786603-a833c6cb-b246-4122-90ef-7fc683f6f8d6.png)
+
+3. Click **“Update”** and to make sure you have the right URL click on the link and make sure your Boutique application is brought up
+   ![image](https://user-images.githubusercontent.com/28930867/135786725-c0b4ffee-4bf3-48f3-bddd-92409c20f273.png)
+
+## Update Agent Check Definitions and Agent Policies
+
+   There is a custom Agent Client Collector policy that will pull critical observability metrics from Prometheus in your environment.  We need to update this custom policy and checks to point to your Prometheus instance.
+
+   
 
 
 
