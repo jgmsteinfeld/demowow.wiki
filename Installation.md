@@ -202,15 +202,11 @@ Validate the following Plugins are turned on:
    * DW_02_Event_Generator_v2.5.xml
    * DW_03_DemoWow_01.xml
    * DW_03_DemoWow_02.xml
-•	5_DemoWowv2_1.xml
-•	6_DemoWow_2_2.xml
-•	7_DemoWowv2_3.xml
-•	8_DemoWow2_4.xml
-•	9_System Status v2 1.0.1.xml
-•	10_System Status v2_1.xml
-•	11_System Status v2 - Global Update.xml
-•	12_K8s_istio_service_metrics.xml
-•	13_DemoWow_KB_EvtGen.xml
+   * DW_04_Microservice availability and performance.xml
+   * DW_05_System Status v2 1.0.1.xml
+   * DW_06_System Status v2_1.xml
+   * DW_07_System Status v2 - Global Update.xml
+   * DW_08_DemoWow_KB_EvtGen.xml
 
 
 
