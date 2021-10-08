@@ -243,4 +243,42 @@ Validate the following Plugins are turned on:
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632568-bad1f563-f18c-43d8-9418-880078b89406.png">
 
-    
+
+## Update Metric View Configuration
+
+We now need to update the Metric View Configurations so that Microservice metric charts show up correctly for our microservices.
+
+1. Go to **“Event Management > Administration > Metrics View Configuration”** and filter the list for **“Configuration Item Type = cmdb_ci_kubernetes_service”**. This should give you a list of 4 metric view configurations (see below)
+
+   <img width=1200 src="https://user-images.githubusercontent.com/28930867/136633996-3a65d033-b862-4397-a233-a9c3f06a9255.png">
+
+2. We need to update **“Source Metrics Types”** to point to the right ones.  Here is the mapping that should be done.
+
+   <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634129-5c772a73-b067-4249-8b3d-0e03ac709e2c.png">
+
+## Update IntegrationHub Connection to integrate with your DemoWow EC2 Instance
+
+1.	Go to **“IntegrationHub > Connections”** and click on **“demoWowConn”** connection.
+2.	Change the **“Host”** field to the Private IP Address of your EC2 instance & Change the **“MID Server”** to your containerized MID running in the cluster and click **"Update"**.
+
+    <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634311-7adfa759-51e5-414b-be09-935c2f81f754.png">
+
+3.	Go to “Credentials” and click on the “demowow” credential and change the following:
+    * **“SSH private key”** to private key you used to launch your EC2 instance.  Open the .pem private key file and copy the entire contents to your SSH private key field
+
+    * Select your containerized mid as the specific MID Server to use
+    * Save the record.
+
+       <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634430-fe5bc27f-98d4-4b43-af7b-2917e16a7828.png">
+
+       > NOTE: Make sure you get entire contents even including the Begin and End RSA PRIVATE KEY lines.
+
+
+4. Now click “Test Credential” against your demowow EC2 instance and make sure it comes back successful.
+
+## Configure Slack Integration
+
+
+
+
+
