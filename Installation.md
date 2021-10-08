@@ -223,12 +223,24 @@ Validate the following Plugins are turned on:
 
    There is a custom Agent Client Collector policy that will pull critical observability metrics from Prometheus in your environment.  We need to update this custom policy and checks to point to your Prometheus instance.
 
-   
+1. We need to update our Kubernetes microservices with their appropriate URLs. This will allow us to directly monitor their availability and performance.
+
+2. Go to “Agent Client Collector > Policies” and open the “Microservice availability and performanc” policy 
+(NOTE: name is truncated due to size of name field)
+
+3.	Click on “Edit in Sandbox” and go to the “Proxy Settings” tab and update this with the ACC agent that has the most checks (See below) and click “Save” and then “Republish” and “Publish” in the dialog that pops up.
+
+    <img width= 1200 src="https://user-images.githubusercontent.com/28930867/136631024-4a5df404-ffaa-47ea-ab4e-798ad20e2360.png">
+
+4.	Now goto **“Configuration > Kubernetes > Services” and add “Service URL”** to the list view.
+
+    <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632140-a5b21b0c-7caa-4228-a8f4-20464f27d4d4.png">
 
 
+5. Update the cartservice and productcatalogservice URLs to the following values as found in the “/home/ec2-user/microserviceaccess” file:
+   * cartservice **“Service URL” = <Value of the “Public IstioGateway URL”>/cart**
+   * productcatalogservice **“Service URL” = <Public IstioGateway URL>/product/66VCHSJNUP**
 
-   
+    <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632568-bad1f563-f18c-43d8-9418-880078b89406.png">
 
-
-
-
+    
