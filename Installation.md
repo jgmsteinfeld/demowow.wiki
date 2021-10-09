@@ -278,6 +278,13 @@ We now need to update the Metric View Configurations so that Microservice metric
 
 ## Configure Slack Integration
 
+Follow these steps to setup a slack workspace and receive notifications when alerts and automated DevOps change requests are created.
+
+1.	Go to Slack.com
+2.	Click on **"Create a workspace"**
+
+
+
 
 
 
