@@ -283,9 +283,53 @@ Follow these steps to setup a slack workspace and receive notifications when ale
 1.	Go to Slack.com
 2.	Click on **"Create a workspace"**
 
+    <img width=1200 src=https://user-images.githubusercontent.com/28930867/136640420-d53b37ab-c887-4265-a757-fdf6143dfd9f.png>
 
 
+3.	Note that you must create your workspace using your personal email ID as you would not have Slack Admin access within ServiceNow
+
+    <img width=300 src="https://user-images.githubusercontent.com/28930867/136640486-565e7b97-082a-4b6c-9cce-204f2e509bc3.png">
+    <img width=300 src="https://user-images.githubusercontent.com/28930867/136640491-d38c7b6a-7872-4f4a-90a7-f5b39f1ac6a0.png">
+
+4.	Note that you will receive a different code in your email
+
+    <img width=300 src=https://user-images.githubusercontent.com/28930867/136640981-c637412c-d882-4406-918d-e850beb47716.png>
+    <img width=300 src="https://user-images.githubusercontent.com/28930867/136640982-ca41f4b3-afb0-4898-9baf-f395f0384151.png">
+
+5.	You can give any name for your company and project
+6.	Skip the step about ‘adding teammates’ and open slack as shown below
+
+    <img width=600 src="https://user-images.githubusercontent.com/28930867/136641299-c4862dc4-81da-4837-9952-ff7c1910a3fb.png">
+
+7. A new workspace will be available for you
+
+    <img width=600 src="https://user-images.githubusercontent.com/28930867/136641365-b3126d5e-8597-41f8-8b2e-ff2154a0db20.png">
+
+8. Create a channel and give it a meaningful name like SREops
 
 
+   <img width=250 src="https://user-images.githubusercontent.com/28930867/136641442-c2875826-994d-4afa-9278-44dbedc710ef.png">
+   <img width=300 src="https://user-images.githubusercontent.com/28930867/136641454-081a36ba-ce94-42f9-9b0a-4805bde05c35.png">
+
+9. Go to ‘Manage Apps’ as shown below
+
+   <img width=400 src="https://user-images.githubusercontent.com/28930867/136641622-0ce787c2-c3f6-4cda-b0f8-114ab023e726.png">
+
+10. Search for webhooks and click on ‘incoming webhooks’ as shown below
+    <img width=800 src="https://user-images.githubusercontent.com/28930867/136641677-3a6f42e9-a6ac-4518-82dc-fb1f08916e55.png">
+
+11. From the subsequent page that loads, click on ‘Add to Slack’ as shown below
+
+12. Now choose the channel you created in a previous step
+
+    <img width=800 src="https://user-images.githubusercontent.com/28930867/136641798-366d41fb-0a3c-4a5c-82ab-5d089760fa16.png">
+
+13. A webhook URL will be generated. Copy that as we will be adding that to the ServiceNow instance
+
+    <img width=1200 src="https://user-images.githubusercontent.com/28930867/136641873-f13bf0b3-94d8-4a51-afd3-3f12d57ad0a3.png"> 
+
+14. In your ServiceNow instance go to “SN Slack Integration > Configuration” and paste in your Webhook URL from the step above and make sure the “Enable Slack Integration” is set to true
+
+    <img width=400 src="https://user-images.githubusercontent.com/28930867/136641925-6f9d2ad7-47a2-47f8-a75b-32d8adcc0738.png">
 
 
