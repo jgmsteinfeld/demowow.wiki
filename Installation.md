@@ -212,7 +212,7 @@ Validate the following Plugins are turned on:
 
    We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a vew “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
 
-1. Go to **“Event Management > Application Services”** and from the list view click on the gear icon and add the "URL" field to the list put in the Boutique application URL which is “Public IstioGateway URL” from your EC2 instance (See Below).
+1. Go to **“Event Management > Application Services”** and from the list view click on the gear icon and add the **"URL"** field to the list put in the Boutique application URL which is **“Public IstioGateway URL”** from your EC2 instance (See Below).
 
    <img width="1510" alt="2021-10-03_23-07-18" src="https://user-images.githubusercontent.com/28930867/135787360-91740cf6-3892-4c34-9352-7ead69cbf6ea.png">
    
@@ -225,10 +225,10 @@ Validate the following Plugins are turned on:
 
 1. We need to update our Kubernetes microservices with their appropriate URLs. This will allow us to directly monitor their availability and performance.
 
-2. Go to “Agent Client Collector > Policies” and open the “Microservice availability and performanc” policy 
+2. Go to **“Agent Client Collector > Policies”** and open the **“Microservice availability and performanc”** policy 
 (NOTE: name is truncated due to size of name field)
 
-3.	Click on “Edit in Sandbox” and go to the “Proxy Settings” tab and update this with the ACC agent that has the most checks (See below) and click “Save” and then “Republish” and “Publish” in the dialog that pops up.
+3.	Click on **“Edit in Sandbox”** and go to the **“Proxy Settings”** tab and update this with the ACC agent that has the most checks (See below) and click “Save” and then “Republish” and “Publish” in the dialog that pops up.
 
     <img width= 1200 src="https://user-images.githubusercontent.com/28930867/136631024-4a5df404-ffaa-47ea-ab4e-798ad20e2360.png">
 
@@ -237,7 +237,7 @@ Validate the following Plugins are turned on:
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632140-a5b21b0c-7caa-4228-a8f4-20464f27d4d4.png">
 
 
-5. Update the cartservice and productcatalogservice URLs to the following values as found in the “/home/ec2-user/microserviceaccess” file:
+5. Update the cartservice and productcatalogservice URLs to the following values as found in the **“/home/ec2-user/microserviceaccess”** file:
    * cartservice **“Service URL” = <Value of the “Public IstioGateway URL”>/cart**
    * productcatalogservice **“Service URL” = <Public IstioGateway URL>/product/66VCHSJNUP**
 
