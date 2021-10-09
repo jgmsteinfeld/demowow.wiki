@@ -297,7 +297,7 @@ Follow these steps to setup a slack workspace and receive notifications when ale
     <img width=300 src="https://user-images.githubusercontent.com/28930867/136640982-ca41f4b3-afb0-4898-9baf-f395f0384151.png">
 
 5.	You can give any name for your company and project
-6.	Skip the step about ‘adding teammates’ and open slack as shown below
+6.	Skip the step about **"adding teammates"** and open slack as shown below
 
     <img width=600 src="https://user-images.githubusercontent.com/28930867/136641299-c4862dc4-81da-4837-9952-ff7c1910a3fb.png">
 
@@ -315,10 +315,10 @@ Follow these steps to setup a slack workspace and receive notifications when ale
 
    <img width=400 src="https://user-images.githubusercontent.com/28930867/136641622-0ce787c2-c3f6-4cda-b0f8-114ab023e726.png">
 
-10. Search for webhooks and click on ‘incoming webhooks’ as shown below
+10. Search for webhooks and click on **"incoming webhooks"** as shown below
     <img width=800 src="https://user-images.githubusercontent.com/28930867/136641677-3a6f42e9-a6ac-4518-82dc-fb1f08916e55.png">
 
-11. From the subsequent page that loads, click on ‘Add to Slack’ as shown below
+11. From the subsequent page that loads, click on **"Add to Slack"** as shown below
 
 12. Now choose the channel you created in a previous step
 
@@ -328,7 +328,7 @@ Follow these steps to setup a slack workspace and receive notifications when ale
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136641873-f13bf0b3-94d8-4a51-afd3-3f12d57ad0a3.png"> 
 
-14. In your ServiceNow instance go to “SN Slack Integration > Configuration” and paste in your Webhook URL from the step above and make sure the “Enable Slack Integration” is set to true
+14. In your ServiceNow instance go to **“SN Slack Integration > Configuration”** and paste in your Webhook URL from the step above and make sure the “Enable Slack Integration” is set to true
 
     <img width=400 src="https://user-images.githubusercontent.com/28930867/136641925-6f9d2ad7-47a2-47f8-a75b-32d8adcc0738.png">
 
