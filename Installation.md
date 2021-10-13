@@ -177,6 +177,7 @@ Validate the following Plugins are turned on:
          `$cat /home/ec2-user/microservicesaccess`
        
       And click on copy into your browser the URL for **“Public Kiali Access”**
+      > **Note: Cloud Native Operations can get service to service connections via tcp connections as well as Istio Service-Mesh**
 
       <img width="1200" alt="2021-10-02_17-49-45" src=https://user-images.githubusercontent.com/28930867/135732785-414051d3-c5f9-458f-b6d1-24b24614ced3.png>
 
