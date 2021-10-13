@@ -31,7 +31,7 @@ Validate the following Plugins are turned on:
    ![Amazon Linux 2 Instance Type](https://user-images.githubusercontent.com/28930867/134737923-3b7906a6-4962-494a-bb78-5c936879cd7f.png)
    * **Step 2: Instance Type = t2.2xlarge** – 8vCPUs, 32 GB RAM – We are working to slim down the requirements, but this is what we recommend for the current version.
    * **Step 3: Configure Instance Details** = \<Click Next\>
-   * **Step 4: Add Storage** = \<Click Next\>
+   * **Step 4: Add Storage** = 100GB or Larger
    * **Step 5: Add Tags** = \<Add Appropriate Tags like "Owner = \<Your Name\>, Purpose = DemoWow Demos"
    * **Step 6: Configure Security Group** - You need to add zScalar and your true Public IP address entries
      * Goto: https://ip.zscaler.com/
