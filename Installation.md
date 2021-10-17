@@ -67,7 +67,7 @@ Validate the following Plugins are turned on:
 
    > NOTE: You should see the following file in the /home/ec2-user directory:  _install_microservices_demo.sh_
 
-3. Logout and back into your EC2 insance - This is needed so users docker permissions can take effect
+3. Logout and back into your EC2 insance - This is needed so ec2-user's docker permissions can take effect
 
 4. Validate docker permissions are set by running the following command and making sure no errors are displayed
 
