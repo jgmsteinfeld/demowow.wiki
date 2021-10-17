@@ -71,7 +71,7 @@ Validate the following Plugins are turned on:
 
 4. Validate docker permissions are set by running the following command and making sure no errors are displayed
 
-   `docker version`
+   `$ docker version`
 
 3. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
    
