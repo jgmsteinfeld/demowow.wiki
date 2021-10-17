@@ -12,7 +12,7 @@ Validate the following Plugins are turned on:
 
 **Store Application Plugins**
 * CMDB CI Class Models (sn_cmdb_ci_class) - Version 1.21.0 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/ae99d84b2320330006c0110d96bf65b3/1.28.0)
-* Discovery and Service Mapping Patterns (sn_itom_patterns) - Version 1.0.72 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/06a71b1367e4130051c9027e2685ef1e/1.0.81)
+* Discovery and Service Mapping Patterns (sn_itom_pattern) - Version 1.0.72 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/06a71b1367e4130051c9027e2685ef1e/1.0.81)
 * Agent Client Collector Framework version (sn_agent) - Version 2.5.0 [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee9/2.5.0)
 * Event Management Core (sn_em_ai) - Version 19.2.8 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/b0548dac9f4a0300df729b0cc32e702f/19.2.8?referer=%2Fstore%2Fsearch%3Flistingtype%3Dallintegrations%25253Bancillary_app%25253Bcertified_apps%25253Bcontent%25253Bindustry_solution%25253Boem%25253Butility%25253Btemplate%26q%3Devent%2520management%2520core&sl=sh)
 * Agent Client Collector for Monitoring (. ) - Version 2.5.1 [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee7/2.5.1)
@@ -67,6 +67,12 @@ Validate the following Plugins are turned on:
 
    > NOTE: You should see the following file in the /home/ec2-user directory:  _install_microservices_demo.sh_
 
+3. Logout and back into your EC2 insance - This is needed so users docker permissions can take effect
+
+4. Validate docker permissions are set by running the following command and making sure no errors are displayed
+
+   `docker version`
+
 3. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
    
    `$ ./install_microservices_demo.sh` 
@@ -74,6 +80,7 @@ Validate the following Plugins are turned on:
    and selecting “1” to deploy the Boutique application.
 
    ![Install_microservices_demo.sh](https://user-images.githubusercontent.com/28930867/133861162-b7a164f2-1967-4bfd-96f6-bc22ebda0f00.png)
+
 
    > _**NOTE: This script will take about ~5 min to run and it installs the following:**_
    > * Stands up the Kubernetes cluster using Minikube
