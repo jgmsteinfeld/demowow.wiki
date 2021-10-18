@@ -220,7 +220,7 @@ Validate the following Plugins are turned on:
 
    We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a new “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
 
-1. Go to **“Event Management > Application Services”** and from the list view click on the gear icon and add the **"URL"** field to the list put in the Boutique application URL which is **“Public IstioGateway URL”** from your EC2 instance (See Below).
+1. Go to **“Event Management > Services > Application Services”** and from the list view click on the gear icon and add the **"URL"** field to the list put in the Boutique application URL which is **“Public IstioGateway URL”** from your EC2 instance (See Below).
 
    <img width="1510" alt="2021-10-03_23-07-18" src="https://user-images.githubusercontent.com/28930867/135787360-91740cf6-3892-4c34-9352-7ead69cbf6ea.png">
    
@@ -229,32 +229,33 @@ Validate the following Plugins are turned on:
 
 ## Update Agent Check Definitions and Agent Policies
 
-   There is a custom Agent Client Collector policy that will pull critical observability metrics from Prometheus in your environment.  We need to update this custom policy and checks to point to your Prometheus instance.
+   There is a custom Agent Client Collector policy "Microservice availability and performanc" that will check the health of the Boutique app and microservices.  We need to update this custom policy so they point to the ACC agent in your cluster. We will also update the URL of a couple of your microservices used by these check definitions.
 
-1. We need to update our Kubernetes microservices with their appropriate URLs. This will allow us to directly monitor their availability and performance.
+1. Go to **“Agent Client Collector > Policies”** and open the **“Microservice availability and performanc”** policy 
+    
+    > NOTE: name is truncated due to size of name field
 
-2. Go to **“Agent Client Collector > Policies”** and open the **“Microservice availability and performanc”** policy 
-(NOTE: name is truncated due to size of name field)
-
-3.	Click on **“Edit in Sandbox”** and go to the **“Proxy Settings”** tab and update this with the ACC agent that has the most checks (See below) and click “Save” and then “Republish” and “Publish” in the dialog that pops up.
+2.	Click on **“Edit in Sandbox”** and go to the **“Proxy Settings”** tab and update this with the ACC agent that has the most checks (See below) and click **“Save”** and then **“Republish”** and **“Publish”** in the dialog that pops up.
 
     <img width= 1200 src="https://user-images.githubusercontent.com/28930867/136631024-4a5df404-ffaa-47ea-ab4e-798ad20e2360.png">
 
-4.	Now goto **“Configuration > Kubernetes > Services” and add “Service URL”** to the list view.
+3. We need to update our Kubernetes microservices with their appropriate URLs. This will allow us to directly monitor their availability and performance.
+
+4.	Go to **“Configuration > Kubernetes > Services” and add “Service URL”** to the list view.
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632140-a5b21b0c-7caa-4228-a8f4-20464f27d4d4.png">
 
 
-5. Update the cartservice and productcatalogservice URLs to the following values as found in the **“/home/ec2-user/microserviceaccess”** file:
+5. Update the **cartservice** and **productcatalogservice** URLs to the following values:
    * cartservice **“Service URL” = <Value of the “Public IstioGateway URL”>/cart**
-   * productcatalogservice **“Service URL” = <Public IstioGateway URL>/product/66VCHSJNUP**
+   * productcatalogservice **“Service URL” = <"Public IstioGateway URL">/product/66VCHSJNUP**
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136632568-bad1f563-f18c-43d8-9418-880078b89406.png">
 
 
 ## Update Metric View Configuration
 
-We now need to update the Metric View Configurations so that Microservice metric charts show up correctly for our microservices.
+We now need to update the Metric View Configurations so that Microservice metric charts show up correctly in the Operator Workspace for our microservices.
 
 1. Go to **“Event Management > Administration > Metrics View Configuration”** and filter the list for **“Configuration Item Type = cmdb_ci_kubernetes_service”**. This should give you a list of 4 metric view configurations (see below)
 
@@ -262,7 +263,7 @@ We now need to update the Metric View Configurations so that Microservice metric
 
 2. We need to update **“Source Metrics Types”** to point to the right ones.  Here is the mapping that should be done.
 
-   <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634129-5c772a73-b067-4249-8b3d-0e03ac709e2c.png">
+   <img width="1200" src="https://user-images.githubusercontent.com/28930867/137816465-09527f30-5aa7-4338-90e4-361126df1d37.png">
 
 ## Update IntegrationHub Connection to integrate with your DemoWow EC2 Instance
 
