@@ -181,7 +181,7 @@ Validate the following Plugins are turned on:
 
      This should almost mirror the view you have in the Kiali dashboard. Since they are both reading Service-Mesh connections (Kiali dashboard link is found on the EC2 instance by running: 
       
-      `$cat /home/ec2-user/microservicesaccess`
+      `$ cat /home/ec2-user/microservicesaccess`
        
       And click on copy into your browser the URL for **“Public Kiali Access”**
       > **Note: Cloud Native Operations can get service to service connections via tcp connections as well as Istio Service-Mesh**
@@ -218,7 +218,7 @@ Validate the following Plugins are turned on:
 
 ## Update URL field for the Application Service
 
-   We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a vew “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
+   We have some ACC-M checks to measure response time of the Boutique application and microservice components. To make it easier to setup and manage a new “URL” field has been added to the application service and Kubernetes service CI classes. We now need to update these URL fields so our checks work.
 
 1. Go to **“Event Management > Application Services”** and from the list view click on the gear icon and add the **"URL"** field to the list put in the Boutique application URL which is **“Public IstioGateway URL”** from your EC2 instance (See Below).
 
