@@ -59,7 +59,7 @@ Validate the following Plugins are turned on:
 
 2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory).
 
-   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.1/install_demowow.sh | bash`
+   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.2/install_demowow.sh | bash`
 
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
 
@@ -272,7 +272,7 @@ We now need to update the Metric View Configurations so that Microservice metric
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634311-7adfa759-51e5-414b-be09-935c2f81f754.png">
 
-3.	Go to “Credentials” and click on the “demowow” credential and change the following:
+3.	Go to “Credentials” and click on the **“demowow”** credential and change the following:
     * **“SSH private key”** to private key you used to launch your EC2 instance.  Open the .pem private key file and copy the entire contents to your SSH private key field
 
     * Select your containerized mid as the specific MID Server to use
@@ -280,7 +280,7 @@ We now need to update the Metric View Configurations so that Microservice metric
 
        <img width=1200 src="https://user-images.githubusercontent.com/28930867/136634430-fe5bc27f-98d4-4b43-af7b-2917e16a7828.png">
 
-       > NOTE: Make sure you get entire contents even including the Begin and End RSA PRIVATE KEY lines.
+       > **NOTE: Make sure you get entire contents even including the Begin and End RSA PRIVATE KEY lines**.
 
 
 4. Now click “Test Credential” against your demowow EC2 instance and make sure it comes back successful.
@@ -320,7 +320,7 @@ Follow these steps to setup a slack workspace and receive notifications when ale
    <img width=250 src="https://user-images.githubusercontent.com/28930867/136641442-c2875826-994d-4afa-9278-44dbedc710ef.png">
    <img width=300 src="https://user-images.githubusercontent.com/28930867/136641454-081a36ba-ce94-42f9-9b0a-4805bde05c35.png">
 
-9. Go to ‘Manage Apps’ as shown below
+9. Go to **"Manage Apps"** as shown below
 
    <img width=400 src="https://user-images.githubusercontent.com/28930867/136641622-0ce787c2-c3f6-4cda-b0f8-114ab023e726.png">
 
@@ -337,7 +337,7 @@ Follow these steps to setup a slack workspace and receive notifications when ale
 
     <img width=1200 src="https://user-images.githubusercontent.com/28930867/136641873-f13bf0b3-94d8-4a51-afd3-3f12d57ad0a3.png"> 
 
-14. In your ServiceNow instance go to **“SN Slack Integration > Configuration”** and paste in your Webhook URL from the step above and make sure the “Enable Slack Integration” is set to true
+14. In your ServiceNow instance go to **“SN Slack Integration > Configuration”** and paste in your Webhook URL from the step above and make sure the **“Enable Slack Integration”** is set to true
 
     <img width=400 src="https://user-images.githubusercontent.com/28930867/136641925-6f9d2ad7-47a2-47f8-a75b-32d8adcc0738.png">
 
