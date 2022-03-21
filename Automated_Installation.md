@@ -59,9 +59,9 @@ Validate the following Plugins are turned on:
    
    `$ ssh ec2-user@<your VM public IP> -i <your privatekey.pem>`
 
-2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory).
+2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory). Change "\<demowow ssh password\>" on command below with a password of your choice. Plase make sure this is at least 8 character longs and has upper and lower case characters and contains at least 1 special charcter. 
 
-   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.2/install_demowow.sh | bash`
+   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.3/install_demowow.sh <demowow ssh password> | bash`
 
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
 
@@ -123,9 +123,9 @@ Validate the following Plugins are turned on:
       
    * **Chaos-Mesh Dashboard URL:** Chaos-mesh allows us to introduce random failures into the environment.  No current tests but will be added shortly. In the meantime, please feel free to play and add your own tests (https://chaos-mesh.org/)
 
-## Deploy “Cloud Native Operations” Store Application (Version 2.1.7 on Quebec & 2.2.1 on Rome)
+## Deploy “Cloud Native Operations” Store Application (Version 2.1.7 on Quebec & 2.2.4 on Rome)
 
-1. Follow Instructions for Cloud Native Operations for Version your on ([2.1.7 for Quebec](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.1.7) & [2.2.1 for Rome](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.2.1))
+1. Follow Instructions for Cloud Native Operations for Version your on ([2.1.7 for Quebec](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.1.7) & [2.2.4 for Rome](https://store.servicenow.com/sn_appstore_store.do#!/store/application/5d279757b7e960108e2ab96fce11a9a8/2.2.1))
 
     > **NOTE: CNO Install Guide and update sets are found in the "Supporting Links and Docs" section in the lower right**
       <img src="https://user-images.githubusercontent.com/28930867/135730632-05506737-2666-430b-8438-ac64b01d8f53.png" width="400" height="250" />
@@ -217,6 +217,11 @@ Validate the following Plugins are turned on:
    * DW_06_System Status v2_1.xml
    * DW_07_System Status v2 - Global Update.xml
    * DW_08_DemoWow_KB_EvtGen.xml
+   * DW_09_Grafana plugin v1.3.xml
+   * DW_10_demowow_tag_based_alert_config.xml (May not need)
+   * DW_11_CNO_Fix_DiscoPattern_1085.xml (May Not need in v2.4.3 of CNO)
+   * DW_12_CNO Disco K8 HLA Fix 121221.xml (May Not need in v2.4.3 of CNO)
+   * DW_13_sys_remote_update_set_DEF0267767_missing_key_value_after_k8s_discovery.xml (May Not need in v2.4.3 of CNO)
 
 ## Update URL field for the Application Service
 
