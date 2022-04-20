@@ -75,7 +75,30 @@ Validate the following Plugins are turned on:
 
    `$ docker version`
 
-3. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
+## (Optional) - Setup connection to LightStep to get tracing data
+
+1. Create a Lightstep Access Token fron your LightStep Instance (If you don't have one already)
+2. On the demowow EC2 Instance
+	- Edit /home/ec2-user/install_boutiqueapp.sh  - Uncomment line below and insert your LightStep Access Token
+      ```
+      #Create secret for accessing your LightStep environment
+      kubectl -n boutique create secret generic lightstep-credentials --from-literal=accessToken="\<LightStep Access Token>"
+      ```
+   
+   - cd "/home/ec2-user/git/microservices-demo/release"
+	   - run "mv kubernetes-manifests.yaml kubernetes-manifests.bak"
+	   - run "cp kubernetes-manifests.lightstep kubernetes-manifests.yaml"
+   - cd "/home/ec2-user/git/istio-1.11.2/samples/addons"
+	   - edit "lightstep_prom_LS_sidecar.yaml" and paste in your LightStep Access Token on the following line:
+      ```
+      - --destination.header=lightstep-access-token=<LightStep Access Token>
+      ```
+   - Deploy the sidecar by running the following:
+	   - kubectl -n istio-system apply -f ./lightstep_prom_LS_sidecar.yaml
+
+## Install Containerized Applications
+
+1. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
    
    `$ ./install_microservices_demo.sh` 
    
