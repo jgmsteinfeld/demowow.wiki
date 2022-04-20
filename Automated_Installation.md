@@ -57,7 +57,9 @@ Validate the following Plugins are turned on:
 
 1. ssh to your AWS instance as ec2-user _(with your SSH Key)_
    
-   ```$ ssh ec2-user@<your VM public IP> -i <your privatekey.pem>```
+   ```
+   $ ssh ec2-user@<your VM public IP> -i <your privatekey.pem>
+   ```
 
 2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory). Change "\<demowow ssh password\>" on command below with a password of your choice. Plase make sure this is at least 8 character longs and has upper and lower case characters and contains at least 1 special charcter. 
 
