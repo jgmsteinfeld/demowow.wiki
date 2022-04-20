@@ -13,9 +13,9 @@ Validate the following Plugins are turned on:
 **Store Application Plugins**
 * CMDB CI Class Models (sn_cmdb_ci_class) - Version 1.21.0 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/ae99d84b2320330006c0110d96bf65b3/1.28.0)
 * Discovery and Service Mapping Patterns (sn_itom_pattern) - Version 1.0.72 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/06a71b1367e4130051c9027e2685ef1e/1.0.81)
-* Agent Client Collector Framework version (sn_agent) - Version 2.5.0 [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee9/2.5.0)
+* Agent Client Collector Framework version (sn_agent) - Version 2.7.0 [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee9/2.7.0)
 * Event Management Core (sn_em_ai) - Version 19.2.8 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/b0548dac9f4a0300df729b0cc32e702f/19.2.8?referer=%2Fstore%2Fsearch%3Flistingtype%3Dallintegrations%25253Bancillary_app%25253Bcertified_apps%25253Bcontent%25253Bindustry_solution%25253Boem%25253Butility%25253Btemplate%26q%3Devent%2520management%2520core&sl=sh)
-* Agent Client Collector for Monitoring (. ) - Version 2.5.1 [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee7/2.5.1)
+* Agent Client Collector for Monitoring (. ) - Version 3.1.0 or Higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/deb59787c317030039a3553a81d3aee7/3.1.0)
 * AWS CloudFormation Spoke (sn_aws_cdfrmtn_spk) - v.1.0.0 or Higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/11b8f096876c1010aec3819b88cb0b41/1.0.0)
 * Amazon EC2 Spoke (sn_amazon_ec2_spok) - v1.2.0 or Higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/c408bad20f220010b489c7d92f767e6f/1.2.0)
 * **(Rome Release Only)** - Metric Intelligence (sn_metrics_ng) - Version 1.1.3 or higher [(Store Link)](https://store.servicenow.com/sn_appstore_store.do#!/store/application/bd52fc4f5bafe0100a72d01fb681c77a)
@@ -61,7 +61,7 @@ Validate the following Plugins are turned on:
 
 2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory). Change "\<demowow ssh password\>" on command below with a password of your choice. Plase make sure this is at least 8 character longs and has upper and lower case characters and contains at least 1 special charcter. 
 
-   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.3/install_demowow.sh <demowow ssh password> | bash`
+   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.4/install_demowow.sh <demowow ssh password> | bash`
 
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
 
