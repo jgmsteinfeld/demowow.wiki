@@ -63,11 +63,15 @@ Validate the following Plugins are turned on:
 
 2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory). Change "\<demowow ssh password\>" on command below with a password of your choice. Plase make sure this is at least 8 character longs and has upper and lower case characters and contains at least 1 special charcter. 
 
-   `wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.4/install_demowow.sh <demowow ssh password> | bash`
+   ```
+   wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.4/install_demowow.sh <demowow ssh password> | bash
+   ```
 
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
 
-   `ls -la`
+   ```
+   ls -la
+   ```
 
    > NOTE: You should see the following file in the /home/ec2-user directory:  _install_microservices_demo.sh_
 
@@ -75,7 +79,9 @@ Validate the following Plugins are turned on:
 
 4. Validate docker permissions are set by running the following command and making sure no errors are displayed
 
-   `$ docker version`
+   ```
+   docker version
+   ```
 
 ## (Optional) - Setup connection to LightStep to get tracing data
 
@@ -102,7 +108,9 @@ Validate the following Plugins are turned on:
 
 1. Run the installer (sudo or root not required) which will setup the entire Kubernetes (K8s) environment by running: 
    
-   `$ ./install_microservices_demo.sh` 
+   ```
+   ./install_microservices_demo.sh
+   ``` 
    
    and selecting “1” to deploy the Boutique application.
 
