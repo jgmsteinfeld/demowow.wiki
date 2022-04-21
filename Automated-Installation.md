@@ -98,9 +98,9 @@ Validate the following Plugins are turned on:
 	   - run "cp kubernetes-manifests.lightstep kubernetes-manifests.yaml"
    - cd "/home/ec2-user/git/istio-1.11.2/samples/addons"
 	   - edit "lightstep_prom_LS_sidecar.yaml" and paste in your LightStep Access Token on the following line:
-      ```
-      - --destination.header=lightstep-access-token=<LightStep Access Token>
-      ```
+         ```
+         - --destination.header=lightstep-access-token=<LightStep Access Token>
+         ```
    - Deploy the sidecar by running the following:
 	   - kubectl -n istio-system apply -f ./lightstep_prom_LS_sidecar.yaml
 
