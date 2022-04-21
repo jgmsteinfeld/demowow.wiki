@@ -131,7 +131,9 @@ Validate the following Plugins are turned on:
 
 4. Details for accessing the environment are in a file called “microservicesaccess”, in your home directory (“/home/ec2-user”). Display the contents of this file by catting it out: 
    
-   `$ cat microservicesaccess`
+   ```
+   cat microservicesaccess
+   ```
 
    The output should look similar to the following:
    
@@ -216,7 +218,9 @@ Validate the following Plugins are turned on:
 
      This should almost mirror the view you have in the Kiali dashboard. Since they are both reading Service-Mesh connections (Kiali dashboard link is found on the EC2 instance by running: 
       
-      `$ cat /home/ec2-user/microservicesaccess`
+      ```
+      cat /home/ec2-user/microservicesaccess
+      ```
        
       And click on copy into your browser the URL for **“Public Kiali Access”**
       > **Note: Cloud Native Operations can get service to service connections via tcp connections as well as Istio Service-Mesh**
