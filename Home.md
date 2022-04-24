@@ -14,6 +14,6 @@ Provide a live modern architecture application from which to demonstrate our ITO
 * Application Aware – Context of containerized workloads. Easy ingestion via current tooling (Ex. Istio Service Mesh or APM tooling (Dynatrace, App-D, etc..)
 * Tags – Utilization of tags/labels for application awareness.
 
-## To get this environment proceed to the [Installation Page](https://github.com/jgmsteinfeld/demowow/wiki/Installation)
+## To get this environment proceed to the [Installation Page](https://github.com/jgmsteinfeld/demowow/wiki/Automated-Installation)
 
 
