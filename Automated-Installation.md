@@ -64,7 +64,7 @@ Validate the following Plugins are turned on:
 2. Install demowow pre-requisites by copying the command below in your SSH Session. (Make sure you are in the /home/ec2-user directory). Change "\<demowow ssh password\>" on command below with a password of your choice. Plase make sure this is at least 8 character longs and has upper and lower case characters and contains at least 1 special charcter. 
 
    ```
-   wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.4/install_demowow.sh <demowow ssh password> | bash
+   wget -O - https://github.com/jgmsteinfeld/demowow/releases/download/v1.6.4/install_demowow.sh | bash -s <demowow ssh password>
    ```
 
 2. Validate the files exist in your ec2-user home directory (/home/ec2-user)by running:
